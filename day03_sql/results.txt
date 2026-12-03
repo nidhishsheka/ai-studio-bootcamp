@@ -1,0 +1,132 @@
+
+-- Q1. Top 5 vendors by total amount paid  (5 rows)
+name | category | payments | total_inr
+Apex Medical Spares | Spare Parts | 55 | 3047299.86
+BioCal Labs | Calibration | 55 | 2302300.10
+CleanTech Facility | Facility | 44 | 2260337.79
+MediSupply Co | Consumables | 52 | 2243856.90
+Swift Logistics | Logistics | 50 | 2162896.82
+
+-- Q2. Duplicate payments: same vendor + invoice number + amount paid more than once  (8 rows)
+vendor_id | invoice_no | amount_inr | payment_id | paid_on
+V001 | INV-V001-4833 | 180261.49 | 608 | 2026-07-24
+V002 | INV-V002-1480 | 52181.30 | 605 | 2026-04-10
+V002 | INV-V002-3695 | 59244.89 | 604 | 2026-04-20
+V003 | INV-V003-2917 | 15810.78 | 607 | 2026-08-10
+V004 | INV-V004-1225 | 8776.02 | 601 | 2026-04-23
+V004 | INV-V004-9423 | 13898.50 | 602 | 2026-11-23
+V008 | INV-V008-3255 | 33411.41 | 606 | 2026-09-16
+V013 | INV-V013-5414 | 23196.14 | 603 | 2026-03-08
+
+-- Q3. Monthly totals paid (by month of payment)  (11 rows)
+month | payments | total_inr
+2026-01-01 | 18 | 991152.94
+2026-02-01 | 48 | 2298809.39
+2026-03-01 | 58 | 2512589.05
+2026-04-01 | 66 | 4028806.51
+2026-05-01 | 55 | 2259479.99
+2026-06-01 | 65 | 2712012.25
+2026-07-01 | 64 | 3166430.51
+2026-08-01 | 58 | 2878759.42
+2026-09-01 | 51 | 2360912.93
+2026-10-01 | 62 | 3078022.82
+2026-11-01 | 33 | 1612839.20
+
+-- Q4. Late payments: paid after due date, with days late  (10 rows)
+payment_id | name | invoice_no | due_date | paid_on | days_late | amount_inr
+187 | Kaveri Traders | INV-V008-8170 | 2026-04-19 | 2026-05-29 | 40 | 60371.86
+503 | CleanTech Facility | INV-V006-7437 | 2026-09-12 | 2026-10-22 | 40 | 22592.33
+540 | Lotus Biomed | INV-V009-8960 | 2026-05-16 | 2026-06-25 | 40 | 17464.83
+370 | Sri Ganesh Electricals | INV-V013-5842 | 2026-06-19 | 2026-07-28 | 39 | 38247.32
+328 | Orion Parts | INV-V010-9300 | 2026-07-28 | 2026-09-05 | 39 | 34628.71
+369 | Swift Logistics | INV-V003-1439 | 2026-02-28 | 2026-04-08 | 39 | 51522.41
+415 | CleanTech Facility | INV-V006-1011 | 2026-04-02 | 2026-05-11 | 39 | 16075.74
+363 | Apex Medical Spares | INV-V001-1152 | 2026-09-17 | 2026-10-25 | 38 | 11223.28
+115 | CleanTech Facility | INV-V006-8213 | 2026-03-05 | 2026-04-12 | 38 | 28105.00
+164 | BioCal Labs | INV-V002-1744 | 2026-09-23 | 2026-10-31 | 38 | 34368.18
+
+-- Q5. Late-payment rate per vendor (only vendors with 10+ paid invoices)  (16 rows)
+name | paid_invoices | pct_late
+Zenith IT Solutions | 17 | 35.3
+Sri Ganesh Electricals | 23 | 34.8
+Apex Medical Spares | 55 | 27.3
+NetCore IT | 39 | 25.6
+Orion Parts | 24 | 25.0
+Nila Transport | 26 | 23.1
+CleanTech Facility | 44 | 20.5
+Lotus Biomed | 36 | 19.4
+MediSupply Co | 52 | 19.2
+Kovai Medical Agencies | 16 | 18.8
+Kaveri Traders | 43 | 18.6
+BioCal Labs | 55 | 16.4
+... 4 more
+
+-- Q6. Outstanding (unpaid) invoices already past due as of 2026-11-30  (29 rows)
+name | invoice_no | due_date | days_overdue | amount_inr
+Lotus Biomed | INV-V009-9673 | 2026-01-24 | 310 | 39015.99
+Swift Logistics | INV-V003-3248 | 2026-02-13 | 290 | 25705.94
+MediSupply Co | INV-V004-3762 | 2026-02-14 | 289 | 9881.94
+MediSupply Co | INV-V004-2638 | 2026-02-22 | 281 | 53130.25
+Pioneer Gas Supply | INV-V017-8259 | 2026-03-14 | 261 | 14773.72
+Apex Medical Spares | INV-V001-7666 | 2026-03-27 | 248 | 96247.47
+Nila Transport | INV-V012-5093 | 2026-04-15 | 229 | 28580.22
+Lotus Biomed | INV-V009-4164 | 2026-04-21 | 223 | 26446.94
+MediSupply Co | INV-V004-8728 | 2026-05-08 | 206 | 65708.67
+Pioneer Gas Supply | INV-V017-8145 | 2026-05-12 | 202 | 23214.12
+Kaveri Traders | INV-V008-6567 | 2026-06-16 | 167 | 9801.74
+BioCal Labs | INV-V002-3481 | 2026-06-19 | 164 | 13877.30
+... 17 more
+
+-- Q7. Spend by category with share of total  (6 rows)
+category | total_inr | pct_of_total
+Consumables | 6411843.57 | 23.0
+Spare Parts | 6331377.56 | 22.7
+Calibration | 4749401.81 | 17.0
+Facility | 3847811.21 | 13.8
+Logistics | 3719998.57 | 13.3
+IT Services | 2839382.29 | 10.2
+
+-- Q8. Average days from invoice to payment per payment-terms bucket  (3 rows)
+payment_terms_days | avg_days_to_pay | n
+15 | 13.7 | 364
+30 | 22.9 | 46
+45 | 33.2 | 168
+
+-- Q9. Unusually large payments: more than 3x that vendor's median amount  (10 rows)
+payment_id | name | amount_inr | vendor_median
+58 | Delta Instruments | 499865.72 | 24362.11
+118 | Zenith IT Solutions | 353819.73 | 32626.46
+391 | Pioneer Gas Supply | 210218.28 | 23214.12
+329 | Delta Instruments | 158622.59 | 24362.11
+133 | CleanTech Facility | 217993.88 | 37144.75
+190 | Lotus Biomed | 192263.56 | 37882.49
+499 | Apex Medical Spares | 202346.16 | 45846.35
+564 | BioCal Labs | 156140.00 | 36253.87
+317 | Sri Ganesh Electricals | 146157.19 | 34076.77
+16 | BioCal Labs | 152069.93 | 36253.87
+
+-- Q10. Month-over-month change in total paid  (11 rows)
+month | total_inr | mom_pct
+2026-01-01 | 991152.94 | None
+2026-02-01 | 2298809.39 | 131.9
+2026-03-01 | 2512589.05 | 9.3
+2026-04-01 | 4028806.51 | 60.3
+2026-05-01 | 2259479.99 | -43.9
+2026-06-01 | 2712012.25 | 20.0
+2026-07-01 | 3166430.51 | 16.8
+2026-08-01 | 2878759.42 | -9.1
+2026-09-01 | 2360912.93 | -18.0
+2026-10-01 | 3078022.82 | 30.4
+2026-11-01 | 1612839.20 | -47.6
+
+EXPLAIN before index:
+  Seq Scan on payments  (cost=0.00..17.80 rows=1 width=128) (actual time=0.038..0.038 rows=0 loops=1)
+    Filter: ((vendor_id = 'V003'::text) AND (invoice_no = 'INV-V003-5000'::text))
+    Rows Removed by Filter: 608
+  Planning Time: 0.020 ms
+  Execution Time: 0.045 ms
+EXPLAIN after index:
+  Index Scan using idx_payments_vendor_invoice on payments  (cost=0.28..8.29 rows=1 width=48) (actual time=0.007..0.007 rows=0 loops=1)
+    Index Cond: ((vendor_id = 'V003'::text) AND (invoice_no = 'INV-V003-5000'::text))
+  Planning Time: 0.078 ms
+  Execution Time: 0.014 ms
