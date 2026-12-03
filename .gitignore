@@ -227,5 +227,4 @@ __marimo__/
 # Bootcamp
 qdrant_data/
 *.qdrant/
-day04_chat/cost_log.csv
 .DS_Store
