@@ -1,0 +1,16 @@
+ticket_id,hospital,equipment,serial_no,issue,priority,status,opened_on,closed_on,amc_covered
+TKT-0001,City Care Hospital,Ventilator,VNT-88213,Low pressure alarm during night shift,critical,closed,2026-10-02,2026-10-03,true
+TKT-0002,Sunrise Multispeciality,Infusion Pump,INF-20931,Occlusion alarm with no blockage,high,in_progress,2026-10-05,,true
+TKT-0003,Green Valley Clinic,Patient Monitor,PMN-44120,SpO2 reading drops to zero intermittently,medium,open,2026-10-07,,false
+TKT-0004,City Care Hospital,Defibrillator,DFB-10022,Battery fails self-test,high,closed,2026-10-08,2026-10-09,true
+TKT-0005,Lakeside General,X-Ray Unit,XRY-77001,Image artefacts on detector edge,medium,open,2026-10-10,,true
+TKT-0006,Sunrise Multispeciality,Ventilator,VNT-88310,Touchscreen unresponsive,High,open,2026-10-11,,true
+TKT-0007,Green Valley Clinic,ECG Machine,ECG-30019,Lead II trace noisy,low,closed,2026-10-12,2026-10-12,false
+TKT-0008,Lakeside General,Infusion Pump,INF-21007,Door latch broken,medium,in_progress,2026-10-14,,true
+TKT-0009,,Patient Monitor,PMN-44188,NIBP cuff not inflating,medium,open,2026-10-15,,true
+TKT-0010,City Care Hospital,Ultrasound,USG-55012,Probe crystal damage suspected,high,open,15-10-2026,,true
+TKT-0011,Sunrise Multispeciality,Autoclave,ACV-90021,Door seal leaking steam,urgent,open,2026-10-16,,false
+TKT-12,Green Valley Clinic,Suction Machine,SUC-11002,Weak suction at max setting,low,open,2026-10-17,,true
+TKT-0013,Lakeside General,Ventilator,VNT-88400,Oxygen sensor calibration failed,critical,closed,2026-10-18,2026-10-15,true
+TKT-0014,City Care Hospital,Syringe Pump,SYP-60044,Rate drift above 5 percent,high,closed,2026-10-19,,true
+TKT-0015,Green Valley Clinic,Patient Monitor,PMN-44201,Screen flickers after warm-up,low,open,2026-10-20,,maybe
