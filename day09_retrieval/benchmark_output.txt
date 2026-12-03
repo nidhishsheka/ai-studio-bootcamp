@@ -1,0 +1,29 @@
+embedder: lsa-tfidf-fallback | reranker: unavailable (install sentence-transformers)
+
+### English (Day 8) (10 queries)
+
+| Config | hit@1 | hit@3 | MRR | ranks |
+|---|---|---|---|---|
+| dense only (Day 8 baseline) | 7/10 | 9/10 | 0.78 | [1, 3, 2, 1, 1, 1, 1, 1, 1, None] |
+| BM25 only | 5/10 | 9/10 | 0.68 | [1, 2, 2, 1, 1, 3, 1, 3, 1, 8] |
+| hybrid (RRF) | 6/10 | 9/10 | 0.74 | [1, 2, 3, 1, 1, 1, 1, 2, 1, 9] |
+| hybrid + glossary | 9/10 | 10/10 | 0.93 | [1, 1, 3, 1, 1, 1, 1, 1, 1, 1] |
+
+### Tamil/English mixed (10 queries)
+
+| Config | hit@1 | hit@3 | MRR | ranks |
+|---|---|---|---|---|
+| dense only (Day 8 baseline) | 7/10 | 8/10 | 0.75 | [None, 1, 1, None, 1, 1, 1, 2, 1, 1] |
+| BM25 only | 7/10 | 7/10 | 0.70 | [None, 1, 1, None, 1, 1, 1, None, 1, 1] |
+| hybrid (RRF) | 7/10 | 8/10 | 0.75 | [None, 1, 1, None, 1, 1, 1, 2, 1, 1] |
+| hybrid + glossary | 10/10 | 10/10 | 1.00 | [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] |
+
+### Held-out mixed (glossary not tuned on these) (5 queries)
+
+| Config | hit@1 | hit@3 | MRR | ranks |
+|---|---|---|---|---|
+| dense only (Day 8 baseline) | 4/5 | 5/5 | 0.90 | [1, 1, 2, 1, 1] |
+| BM25 only | 3/5 | 3/5 | 0.63 | [1, 1, 6, 1, None] |
+| hybrid (RRF) | 4/5 | 4/5 | 0.85 | [1, 1, 4, 1, 1] |
+| hybrid + glossary | 3/5 | 4/5 | 0.75 | [2, 1, 4, 1, 1] |
+
