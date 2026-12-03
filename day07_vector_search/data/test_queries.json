@@ -1,0 +1,12 @@
+[
+{"query": "contract has ended and we didn't renew, what now?", "expected": 9},
+{"query": "what's included if we take the comprehensive plan instead of the basic one", "expected": 2},
+{"query": "how quickly will someone come if our life support machine breaks", "expected": 4},
+{"query": "the drip machine keeps saying the line is blocked", "expected": 20},
+{"query": "oxygen saturation number keeps disappearing on the monitor", "expected": 21},
+{"query": "shock machine battery check failed this morning", "expected": 24},
+{"query": "tax rate on the maintenance bill", "expected": 35},
+{"query": "can I end the agreement before it finishes", "expected": 44},
+{"query": "where do old devices go when we stop using them", "expected": 49},
+{"query": "can your team help over a video call instead of coming", "expected": 45}
+]

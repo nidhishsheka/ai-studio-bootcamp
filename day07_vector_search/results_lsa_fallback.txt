@@ -1,0 +1,13 @@
+embedder: lsa-tfidf-fallback
+HIT  expected  9 got [8, 9, 34]  contract has ended and we didn't renew, what now?
+HIT  expected  2 got [7, 2, 24]  what's included if we take the comprehensive plan instead of the basic one
+HIT  expected  4 got [4, 29, 45]  how quickly will someone come if our life support machine breaks
+HIT  expected 20 got [20, 47, 12]  the drip machine keeps saying the line is blocked
+MISS expected 21 got [12, 3, 22]  oxygen saturation number keeps disappearing on the monitor
+HIT  expected 24 got [24, 23, 21]  shock machine battery check failed this morning
+MISS expected 35 got [1, 6, 37]  tax rate on the maintenance bill
+MISS expected 44 got [9, 8, 48]  can I end the agreement before it finishes
+HIT  expected 49 got [49, 16, 40]  where do old devices go when we stop using them
+HIT  expected 45 got [45, 26, 12]  can your team help over a video call instead of coming
+
+hit-rate@3 = 7/10 (70%)
