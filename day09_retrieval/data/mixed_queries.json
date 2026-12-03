@@ -1,0 +1,12 @@
+[
+{"q": "வென்டிலேட்டர் பேட்டரி எப்போது மாற்ற வேண்டும்?", "lang": "tamil", "source": "aerovent_v300_ventilator.pdf", "answer": "below 45 minutes"},
+{"q": "ventilator la O2 supply fail alarm varudhu, enna pannanum?", "lang": "tanglish", "source": "aerovent_v300_ventilator.pdf", "answer": "Switch to cylinder supply"},
+{"q": "AV-PMK-300 kit la enna irukku?", "lang": "tanglish", "source": "aerovent_v300_ventilator.pdf", "answer": "exhalation valve diaphragm"},
+{"q": "ஆக்சிஜன் சென்சார் கேலிப்ரேஷன் எத்தனை நாளுக்கு ஒருமுறை?", "lang": "tamil", "source": "aerovent_v300_ventilator.pdf", "answer": "every 30 days"},
+{"q": "drip pump block nu kaatudhu but line clear-a irukku", "lang": "tanglish", "source": "flowsure_p20_infusion_pump.pdf", "answer": "sensor needs cleaning or calibration"},
+{"q": "pump door latch odanji pochu, use pannalama?", "lang": "tanglish", "source": "flowsure_p20_infusion_pump.pdf", "answer": "must not be used"},
+{"q": "FS-BAT-6 battery evlo naal ku oru thadava maathanum?", "lang": "tanglish", "source": "flowsure_p20_infusion_pump.pdf", "answer": "every 2 years"},
+{"q": "மானிட்டர் ஸ்கிரீன் கொஞ்ச நேரம் கழித்து மின்னுது", "lang": "tamil", "source": "vitalview_m8_patient_monitor.pdf", "answer": "VV-INV-8"},
+{"q": "BP cuff inflate aagala, enna check pannanum?", "lang": "tanglish", "source": "vitalview_m8_patient_monitor.pdf", "answer": "NIBP leak test"},
+{"q": "VV-SPO2-8 board eppo replace pannanum?", "lang": "tanglish", "source": "vitalview_m8_patient_monitor.pdf", "answer": "failed self-test"}
+]
