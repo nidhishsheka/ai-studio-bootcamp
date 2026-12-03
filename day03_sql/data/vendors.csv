@@ -1,0 +1,21 @@
+vendor_id,name,category,city,payment_terms_days
+V001,Apex Medical Spares,Spare Parts,Kochi,15
+V002,BioCal Labs,Calibration,Coimbatore,45
+V003,Swift Logistics,Logistics,Bengaluru,15
+V004,MediSupply Co,Consumables,Chennai,15
+V005,NetCore IT,IT Services,Kochi,15
+V006,CleanTech Facility,Facility,Kochi,45
+V007,Precision Calibrators,Calibration,Mangaluru,15
+V008,Kaveri Traders,Consumables,Mangaluru,30
+V009,Lotus Biomed,Spare Parts,Coimbatore,15
+V010,Orion Parts,Spare Parts,Coimbatore,15
+V011,Vega Consumables,Consumables,Chennai,45
+V012,Nila Transport,Logistics,Mangaluru,15
+V013,Sri Ganesh Electricals,Facility,Mangaluru,15
+V014,Zenith IT Solutions,IT Services,Kochi,45
+V015,Delta Instruments,Calibration,Kochi,45
+V016,Kovai Medical Agencies,Consumables,Madurai,15
+V017,Pioneer Gas Supply,Consumables,Madurai,45
+V018,Coastal Couriers,Logistics,Bengaluru,15
+V019,Arun Enterprises,Facility,Chennai,45
+V020,Trident Biomedical,Spare Parts,Madurai,30
