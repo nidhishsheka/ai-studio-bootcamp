@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0 -- ./.venv/bin/python3
+rootdir: .
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 7 items
+
+day02_tickets/tests/test_tickets.py::test_valid_row PASSED               [ 14%]
+day02_tickets/tests/test_tickets.py::test_missing_field PASSED           [ 28%]
+day02_tickets/tests/test_tickets.py::test_bad_date PASSED                [ 42%]
+day02_tickets/tests/test_tickets.py::test_bad_enum PASSED                [ 57%]
+day02_tickets/tests/test_tickets.py::test_empty_file PASSED              [ 71%]
+day02_tickets/tests/test_tickets.py::test_closed_before_opened PASSED    [ 85%]
+day02_tickets/tests/test_tickets.py::test_sample_file_counts PASSED      [100%]
+
+============================== 7 passed in 0.06s ===============================
