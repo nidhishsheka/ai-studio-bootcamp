@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "ai-studio-bootcamp"
 version = "0.1.0"
@@ -22,6 +26,10 @@ dependencies = [
 [project.optional-dependencies]
 # Real embedding + reranker models (downloads from HuggingFace on first run)
 models = ["sentence-transformers>=3.0"]
+
+# This repo is a set of day folders, not an installable library: install dependencies only.
+[tool.setuptools]
+packages = []
 
 [tool.pytest.ini_options]
 pythonpath = [".", "day02_tickets", "day04_chat", "day05_triager", "day07_vector_search", "day08_ingestion", "day09_retrieval", "day10_rag"]
