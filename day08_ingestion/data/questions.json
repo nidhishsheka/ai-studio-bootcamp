@@ -1,0 +1,12 @@
+[
+{"q": "how frequently do we need to redo the oxygen reading check on the breathing machine?", "source": "aerovent_v300_ventilator.pdf", "answer": "every 30 days"},
+{"q": "wall oxygen dropped and the ventilator is alarming, what first?", "source": "aerovent_v300_ventilator.pdf", "answer": "Switch to cylinder supply"},
+{"q": "which kit do I order for the six-monthly ventilator service?", "source": "aerovent_v300_ventilator.pdf", "answer": "AV-PMK-300"},
+{"q": "ventilator runs on battery for only 40 min now, is that ok?", "source": "aerovent_v300_ventilator.pdf", "answer": "below 45 minutes"},
+{"q": "drip pump says blocked but tubing is totally fine", "source": "flowsure_p20_infusion_pump.pdf", "answer": "sensor needs cleaning or calibration"},
+{"q": "we ran the pump at 100 an hour for an hour, how much fluid should come out?", "source": "flowsure_p20_infusion_pump.pdf", "answer": "95 to 105 mL"},
+{"q": "the clip that holds the pump door shut snapped, can nurses keep using it?", "source": "flowsure_p20_infusion_pump.pdf", "answer": "must not be used"},
+{"q": "bedside monitor display starts flickering after it has been on a while", "source": "vitalview_m8_patient_monitor.pdf", "answer": "VV-INV-8"},
+{"q": "how much can the BP cuff pressure fall per minute and still pass?", "source": "vitalview_m8_patient_monitor.pdf", "answer": "less than 6 mmHg per minute"},
+{"q": "oxygen saturation still blank even with a new finger sensor", "source": "vitalview_m8_patient_monitor.pdf", "answer": "SpO2 module self-test"}
+]

@@ -1,0 +1,13 @@
+parsed 30 elements from 3 PDFs
+
+fixed-40 (overlap 10)  rank of answer per question: [4, 5, 3, 3, None, 5, 2, 1, 1, None]
+fixed-80 (overlap 20)  rank of answer per question: [1, 3, 3, 1, 1, 1, 2, 4, 1, 9]
+heading (max 220)      rank of answer per question: [1, 3, 2, 1, 1, 1, 1, 1, 1, None]
+
+embedder: lsa-tfidf-fallback
+
+| Strategy | Chunks | Avg words/chunk | hit@1 | hit@3 | MRR |
+|---|---|---|---|---|---|
+| fixed-40 (overlap 10) | 32 | 39 | 2/10 | 5/10 | 0.38 |
+| fixed-80 (overlap 20) | 16 | 75 | 5/10 | 8/10 | 0.65 |
+| heading (max 220) | 15 | 71 | 7/10 | 9/10 | 0.78 |
