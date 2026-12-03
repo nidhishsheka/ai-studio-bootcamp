@@ -1,0 +1,28 @@
+[project]
+name = "ai-studio-bootcamp"
+version = "0.1.0"
+description = "VB Technologies AI Studio 30-day bootcamp work"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.7",
+    "pytest>=8",
+    "pandas>=2.2",
+    "psycopg[binary]>=3.2",
+    "anthropic>=0.40",
+    "tenacity>=8.5",
+    "python-dotenv>=1.0",
+    "qdrant-client>=1.12",
+    "rank-bm25>=0.2.2",
+    "pymupdf>=1.24",
+    "reportlab>=4.2",
+    "scikit-learn>=1.5",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+# Real embedding + reranker models (downloads from HuggingFace on first run)
+models = ["sentence-transformers>=3.0"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "day02_tickets", "day04_chat", "day05_triager", "day07_vector_search", "day08_ingestion", "day09_retrieval", "day10_rag"]
+testpaths = ["day02_tickets/tests", "day04_chat/tests", "day05_triager/tests", "day07_vector_search/tests", "day08_ingestion/tests", "day09_retrieval/tests", "day10_rag/tests"]
