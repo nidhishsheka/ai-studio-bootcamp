@@ -1,0 +1,12 @@
+{
+  "tag": "after_fix",
+  "embedder": "lsa-tfidf-fallback",
+  "k": 4,
+  "n": 30,
+  "context_precision": 0.96,
+  "context_recall": 1.0,
+  "faithfulness": null,
+  "answer_relevance": null,
+  "answerable_answered": "25/25",
+  "unanswerable_refused": "1/5"
+}

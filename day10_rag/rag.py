@@ -27,9 +27,11 @@ from ingest import chunk, load_elements  # noqa: E402
 from ingest.chunkers import Chunk  # noqa: E402
 
 load_dotenv()
-# Calibrated on 25 answerable vs 8 off-topic questions with the offline embedder (see guardrails.md).
-# Recalibrate when you switch to a real embedding model.
-MIN_BM25 = float(os.getenv("RAG_MIN_BM25", "3.7"))
+# Pre-LLM gate: refuse only CLEARLY off-topic questions. Day 10 used 3.7; Day 11's golden set showed a real
+# question at 3.69 being refused, while in-domain-but-unanswerable questions scored 3.8-4.5 (a keyword score
+# cannot tell those apart). 3.0 sits ~0.7 below the lowest answerable score seen (50 questions); in-domain
+# unanswerables are left to the model's "I don't know" + the citation check. Recalibrate with a real embedder.
+MIN_BM25 = float(os.getenv("RAG_MIN_BM25", "3.0"))
 MIN_DENSE = float(os.getenv("RAG_MIN_DENSE", "0.85"))
 K = 4
 

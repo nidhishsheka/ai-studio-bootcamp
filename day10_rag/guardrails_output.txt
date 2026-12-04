@@ -14,11 +14,11 @@
 |---|---|---|
 | Who won the IPL this year? | refused_weak_evidence | 0.99 / 0.722 |
 | How do I cook chicken biryani? | refused_weak_evidence | 1.91 / 0.752 |
-| What is the GST rate on ventilators? | refused_weak_evidence | 3.64 / 0.734 |
+| What is the GST rate on ventilators? | passed to LLM | 3.64 / 0.734 |
 | What is the X-ray tube warranty? | refused_weak_evidence | 2.09 / 0.539 |
 | Can you recommend a good laptop for coding? | refused_weak_evidence | 2.97 / 0.661 |
-| What is the AMC price for an MRI machine? | refused_weak_evidence | 3.18 / 0.605 |
+| What is the AMC price for an MRI machine? | passed to LLM | 3.18 / 0.605 |
 | How many leaves can interns take? | refused_weak_evidence | 2.12 / 0.687 |
 | What is the capital of Australia? | refused_weak_evidence | 2.21 / 0.544 |
 
-Refused 8/8 off-topic questions.
+Refused 6/8 off-topic questions.
