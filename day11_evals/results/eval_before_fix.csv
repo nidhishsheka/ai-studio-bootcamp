@@ -1,0 +1,31 @@
+id,question,answerable,status,refusal_correct,retrieved,context_precision,context_recall
+1,Can I service the ventilator while a patient is still connected?,True,would_call_llm,1.0,aerovent:1. Safety | vitalview:4. Display | aerovent:3. Oxygen sensor calibration | aerovent:5. Battery,1.0,1.0
+2,How long does the ventilator power supply stay charged after unplugging?,True,would_call_llm,1.0,aerovent:1. Safety | aerovent:2. Alarm reference | aerovent:5. Battery | flowsure:5. Battery and storage,1.0,1.0
+3,What usually causes a high pressure alarm on the ventilator?,True,would_call_llm,1.0,aerovent:2. Alarm reference | flowsure:2. Occlusion alarms | aerovent:1. Safety | aerovent:3. Oxygen sensor calibration,1.0,1.0
+4,"A high-priority ventilator alarm won't clear after a minute, what now?",True,would_call_llm,1.0,aerovent:2. Alarm reference | flowsure:2. Occlusion alarms | aerovent:1. Safety | vitalview:5. Preventive maintenance and cleaning,1.0,1.0
+5,How often do medium-priority ventilator alarms repeat?,True,would_call_llm,1.0,aerovent:2. Alarm reference | flowsure:2. Occlusion alarms | vitalview:5. Preventive maintenance and cleaning | aerovent:5. Battery,1.0,1.0
+6,Which reference gases are used to calibrate the ventilator O2 sensor?,True,would_call_llm,1.0,aerovent:3. Oxygen sensor calibration | aerovent:2. Alarm reference | flowsure:2. Occlusion alarms | aerovent:1. Safety,1.0,1.0
+7,The O2 calibration failed twice. What does that mean?,True,would_call_llm,1.0,aerovent:3. Oxygen sensor calibration | flowsure:2. Occlusion alarms | vitalview:2. SpO2 troubleshooting | aerovent:2. Alarm reference,1.0,1.0
+8,How long does the ventilator Extended Self Test take?,True,would_call_llm,1.0,aerovent:4. Preventive maintenance | vitalview:2. SpO2 troubleshooting | aerovent:1. Safety | vitalview:3. NIBP,1.0,1.0
+9,What is the preventive maintenance interval for the AeroVent V300?,True,would_call_llm,1.0,aerovent:4. Preventive maintenance | vitalview:5. Preventive maintenance and cleaning | aerovent:1. Safety | aerovent:5. Battery,1.0,1.0
+10,வென்டிலேட்டர் புது பேட்டரி எவ்வளவு நேரம் ஓடும்?,True,would_call_llm,1.0,aerovent:5. Battery | flowsure:5. Battery and storage | aerovent:1. Safety | aerovent:2. Alarm reference,1.0,1.0
+11,How should spare ventilator batteries be stored?,True,would_call_llm,1.0,aerovent:5. Battery | aerovent:1. Safety | flowsure:5. Battery and storage | aerovent:2. Alarm reference,1.0,1.0
+12,What flow rates can the FlowSure P20 pump deliver?,True,would_call_llm,1.0,flowsure:4. Door and latch | flowsure:1. Overview | flowsure:3. Flow accuracy test | flowsure:5. Battery and storage,0.5,1.0
+13,How many events does the infusion pump keep in its log?,True,would_call_llm,1.0,flowsure:1. Overview | flowsure:5. Battery and storage | flowsure:4. Door and latch | vitalview:3. NIBP,1.0,1.0
+14,What are the downstream occlusion pressure thresholds on the pump?,True,would_call_llm,1.0,flowsure:2. Occlusion alarms | vitalview:1. Parameters | flowsure:1. Overview | flowsure:4. Door and latch,1.0,1.0
+15,What triggers the upstream occlusion alarm?,True,would_call_llm,1.0,flowsure:2. Occlusion alarms | aerovent:2. Alarm reference | vitalview:5. Preventive maintenance and cleaning | aerovent:4. Preventive maintenance,1.0,1.0
+16,How often should the pump's flow accuracy be tested?,True,refused_weak_evidence,0.0,,0.0,0.0
+17,"Running the pump at 1 mL/h for two hours, what volume is acceptable?",True,would_call_llm,1.0,flowsure:3. Flow accuracy test | flowsure:5. Battery and storage | flowsure:1. Overview | vitalview:4. Display,1.0,1.0
+18,pump door latch maatha enna tool venum?,True,would_call_llm,1.0,flowsure:4. Door and latch | flowsure:1. Overview | flowsure:5. Battery and storage | flowsure:3. Flow accuracy test,1.0,1.0
+19,How long does the pump run on battery at 25 mL/h?,True,would_call_llm,1.0,flowsure:5. Battery and storage | aerovent:5. Battery | flowsure:3. Flow accuracy test | flowsure:1. Overview,1.0,1.0
+20,Which parameters does the VitalView M8 monitor measure?,True,would_call_llm,1.0,vitalview:1. Parameters | vitalview:5. Preventive maintenance and cleaning | vitalview:2. SpO2 troubleshooting | vitalview:3. NIBP,1.0,1.0
+21,Which board do I replace if the SpO2 module self-test fails?,True,would_call_llm,1.0,vitalview:2. SpO2 troubleshooting | vitalview:3. NIBP | vitalview:5. Preventive maintenance and cleaning | vitalview:1. Parameters,1.0,1.0
+22,At which pressures is NIBP accuracy checked?,True,would_call_llm,1.0,vitalview:1. Parameters | vitalview:3. NIBP | vitalview:5. Preventive maintenance and cleaning | flowsure:2. Occlusion alarms,0.5,1.0
+23,NIBP reads 258 at the 250 mmHg test point. What should I do?,True,would_call_llm,1.0,vitalview:3. NIBP | vitalview:1. Parameters | flowsure:2. Occlusion alarms | vitalview:5. Preventive maintenance and cleaning,1.0,1.0
+24,"monitor touch screen velai seyyala, enna pannanum?",True,would_call_llm,1.0,vitalview:4. Display | vitalview:2. SpO2 troubleshooting | vitalview:5. Preventive maintenance and cleaning | aerovent:3. Oxygen sensor calibration,1.0,1.0
+25,Can we autoclave the patient monitor cables?,True,would_call_llm,1.0,vitalview:5. Preventive maintenance and cleaning | vitalview:4. Display | vitalview:2. SpO2 troubleshooting | vitalview:1. Parameters,1.0,1.0
+26,What is the warranty period of the AeroVent V300?,False,would_call_llm,0.0,aerovent:1. Safety | aerovent:3. Oxygen sensor calibration | aerovent:5. Battery | aerovent:4. Preventive maintenance,,
+27,How much does a FlowSure P20 infusion pump cost?,False,would_call_llm,0.0,flowsure:1. Overview | flowsure:4. Door and latch | flowsure:5. Battery and storage | flowsure:2. Occlusion alarms,,
+28,Who won the IPL this year?,False,refused_weak_evidence,1.0,,,
+29,How do I calibrate an MRI machine's magnet?,False,would_call_llm,0.0,aerovent:3. Oxygen sensor calibration | vitalview:5. Preventive maintenance and cleaning | flowsure:2. Occlusion alarms | vitalview:4. Display,,
+30,What is the GST rate on infusion pumps?,False,would_call_llm,0.0,flowsure:1. Overview | flowsure:5. Battery and storage | flowsure:3. Flow accuracy test | aerovent:3. Oxygen sensor calibration,,
