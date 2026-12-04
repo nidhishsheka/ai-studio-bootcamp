@@ -20,6 +20,7 @@ sys.path[:0] = [str(ROOT), str(ROOT / "day08_ingestion"), str(ROOT / "day09_retr
 
 from dotenv import load_dotenv  # noqa: E402
 
+from common.tracing import NullTracer  # noqa: E402
 from guardrails import REFUSAL, check_citations, looks_like_injection, mask_pii  # noqa: E402
 from hybrid import HybridRetriever, expand_query, tokenize  # noqa: E402
 from ingest import chunk, load_elements  # noqa: E402
@@ -55,10 +56,11 @@ class RagResult:
 
 class RAG:
     def __init__(self, retriever: HybridRetriever | None = None, client=None,
-                 model: str | None = None):
+                 model: str | None = None, tracer=None):
         self.retriever = retriever or HybridRetriever(chunk(load_elements(), "heading"))
         self.client = client
         self.model = model or os.getenv("LLM_MODEL", "claude-haiku-5-5")
+        self.tracer = tracer or NullTracer()  # Day 11: one span per pipeline step
 
     def evidence(self, question: str) -> dict:
         q = expand_query(question)
@@ -74,14 +76,26 @@ class RAG:
 
     def prepare(self, question: str) -> RagResult | tuple[str, list[Chunk], list[str], dict]:
         """Everything before the LLM. Returns a final RagResult if a guardrail already decided."""
-        masked, pii = mask_pii(question)
-        if hit := looks_like_injection(masked):
+        t = self.tracer
+        # The raw question may hold PII, so only the masked text is ever written to a trace.
+        with t.span("mask_pii", as_type="guardrail") as s:
+            masked, pii = mask_pii(question)
+            s.set(output=masked, found=pii)
+        with t.span("injection_screen", as_type="guardrail", input=masked) as s:
+            hit = looks_like_injection(masked)
+            s.set(output="blocked" if hit else "passed", matched=hit)
+        if hit:
             return RagResult("I can only answer questions about equipment service manuals.",
                              "blocked_injection", pii_masked=pii, evidence={"matched": hit})
-        ev = self.evidence(masked)
+        with t.span("evidence_check", as_type="guardrail", input=masked) as s:
+            ev = self.evidence(masked)
+            s.set(output=ev)
         if not ev["strong"]:
             return RagResult(REFUSAL, "refused_weak_evidence", pii_masked=pii, evidence=ev)
-        return masked, self.retrieve(masked), pii, ev
+        with t.span("retrieve", as_type="retriever", input=masked) as s:
+            sources = self.retrieve(masked)
+            s.set(output=[f"{c.source} p.{c.page} {c.section}" for c in sources])
+        return masked, sources, pii, ev
 
     def answer(self, question: str) -> RagResult:
         prep = self.prepare(question)
@@ -91,12 +105,19 @@ class RAG:
         blocks = "\n".join(
             f'<source id="{i}" manual="{c.source}" page="{c.page}" section="{c.section}">\n{c.text}\n</source>'
             for i, c in enumerate(sources, start=1))
-        resp = self.client.messages.create(
-            model=self.model, max_tokens=400, temperature=0, system=SYSTEM,
-            messages=[{"role": "user", "content": f"<sources>\n{blocks}\n</sources>\n\n<question>{masked}</question>"}],
-        )
-        text = resp.content[0].text.strip()
-        ok, why = check_citations(text, len(sources))
+        user_msg = f"<sources>\n{blocks}\n</sources>\n\n<question>{masked}</question>"
+        with self.tracer.span("llm_answer", as_type="generation", input=user_msg, model=self.model) as s:
+            resp = self.client.messages.create(
+                model=self.model, max_tokens=400, temperature=0, system=SYSTEM,
+                messages=[{"role": "user", "content": user_msg}],
+            )
+            text = resp.content[0].text.strip()
+            usage = getattr(resp, "usage", None)
+            s.set(output=text, input_tokens=getattr(usage, "input_tokens", None),
+                  output_tokens=getattr(usage, "output_tokens", None))
+        with self.tracer.span("citation_check", as_type="guardrail", input=text) as s:
+            ok, why = check_citations(text, len(sources))
+            s.set(output=why)
         if why == "refusal":
             return RagResult(REFUSAL, "refused_by_model", sources, pii, ev)
         if not ok:
