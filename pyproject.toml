@@ -26,11 +26,13 @@ dependencies = [
 [project.optional-dependencies]
 # Real embedding + reranker models (downloads from HuggingFace on first run)
 models = ["sentence-transformers>=3.0"]
+# Langfuse tracing (Day 11+); without it traces still go to a local JSONL file
+tracing = ["langfuse>=5"]
 
 # This repo is a set of day folders, not an installable library: install dependencies only.
 [tool.setuptools]
 packages = []
 
 [tool.pytest.ini_options]
-pythonpath = [".", "day02_tickets", "day04_chat", "day05_triager", "day07_vector_search", "day08_ingestion", "day09_retrieval", "day10_rag"]
-testpaths = ["day02_tickets/tests", "day04_chat/tests", "day05_triager/tests", "day07_vector_search/tests", "day08_ingestion/tests", "day09_retrieval/tests", "day10_rag/tests"]
+pythonpath = [".", "day02_tickets", "day04_chat", "day05_triager", "day07_vector_search", "day08_ingestion", "day09_retrieval", "day10_rag", "day11_evals"]
+testpaths = ["day02_tickets/tests", "day04_chat/tests", "day05_triager/tests", "day07_vector_search/tests", "day08_ingestion/tests", "day09_retrieval/tests", "day10_rag/tests", "day11_evals/tests"]
