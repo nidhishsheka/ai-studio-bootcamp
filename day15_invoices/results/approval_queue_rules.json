@@ -1,0 +1,166 @@
+[
+  {
+    "invoice": "invoice_05.pdf",
+    "confidence": 1.0,
+    "issues": [
+      "grand total 11620.00 != taxable + tax (10620.00)"
+    ],
+    "extracted": {
+      "invoice_no": "APE/26-27/0105",
+      "invoice_date": "2026-11-05",
+      "seller_name": "Apex Medical Spares Pvt Ltd",
+      "seller_gstin": "33DVPMM1252I1ZM",
+      "buyer_gstin": "33XCJCB8383B1Z0",
+      "line_items": [
+        {
+          "description": "Field visit charge",
+          "qty": 1.0,
+          "rate": 1500.0,
+          "amount": 1500.0
+        },
+        {
+          "description": "Calibration service (per device)",
+          "qty": 3.0,
+          "rate": 2500.0,
+          "amount": 7500.0
+        }
+      ],
+      "taxable_value": 9000.0,
+      "cgst": 810.0,
+      "sgst": 810.0,
+      "igst": 0.0,
+      "grand_total": 11620.0
+    }
+  },
+  {
+    "invoice": "invoice_09.pdf",
+    "confidence": 0.85,
+    "issues": [
+      "line items sum 42200.00 != taxable value 43700.00"
+    ],
+    "extracted": {
+      "invoice_no": "DEL/26-27/0109",
+      "invoice_date": "2026-12-28",
+      "seller_name": "Delta Instruments",
+      "seller_gstin": "27QXDXS7539K1ZW",
+      "buyer_gstin": "33EKDKK8510X1ZO",
+      "line_items": [
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 3.0,
+          "rate": 4600.0,
+          "amount": 13800.0
+        },
+        {
+          "description": "oKRAVPMKSOO.2!2O~SOSSSS [",
+          "qty": 2.0,
+          "rate": 14200.0,
+          "amount": 28400.0
+        }
+      ],
+      "taxable_value": 43700.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 7866.0,
+      "grand_total": 51566.0
+    }
+  },
+  {
+    "invoice": "invoice_11.pdf",
+    "confidence": 1.0,
+    "issues": [
+      "CGST 12717.00 != 9% of taxable (8478.00)"
+    ],
+    "extracted": {
+      "invoice_no": "BIO/26-27/0111",
+      "invoice_date": "2026-11-28",
+      "seller_name": "BioCal Labs LLP",
+      "seller_gstin": "33TSVNA5463K1ZZ",
+      "buyer_gstin": "33EYILF1989O1ZZ",
+      "line_items": [
+        {
+          "description": "PM kit AV-PMK-300",
+          "qty": 4.0,
+          "rate": 14200.0,
+          "amount": 56800.0
+        },
+        {
+          "description": "SpO2 board VV-SPO2-8",
+          "qty": 2.0,
+          "rate": 11800.0,
+          "amount": 23600.0
+        },
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 3.0,
+          "rate": 4600.0,
+          "amount": 13800.0
+        }
+      ],
+      "taxable_value": 94200.0,
+      "cgst": 12717.0,
+      "sgst": 8478.0,
+      "igst": 0.0,
+      "grand_total": 115395.0
+    }
+  },
+  {
+    "invoice": "invoice_13.pdf",
+    "confidence": 1.0,
+    "issues": [
+      "seller GSTIN '32FNCNI8238X1Z0' fails format/check-digit"
+    ],
+    "extracted": {
+      "invoice_no": "LOT/26-27/0113",
+      "invoice_date": "2026-11-20",
+      "seller_name": "Lotus Biomed Pvt Ltd",
+      "seller_gstin": "32FNCNI8238X1Z0",
+      "buyer_gstin": "33HVAOK7630U1ZX",
+      "line_items": [
+        {
+          "description": "Door latch FS-DL-20",
+          "qty": 4.0,
+          "rate": 1850.0,
+          "amount": 7400.0
+        },
+        {
+          "description": "SpO2 board VV-SPO2-8",
+          "qty": 4.0,
+          "rate": 11800.0,
+          "amount": 47200.0
+        },
+        {
+          "description": "PM kit AV-PMK-300",
+          "qty": 4.0,
+          "rate": 14200.0,
+          "amount": 56800.0
+        }
+      ],
+      "taxable_value": 111400.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 20052.0,
+      "grand_total": 131452.0
+    }
+  },
+  {
+    "invoice": "invoice_14.pdf",
+    "confidence": 0.744,
+    "issues": [
+      "seller GSTIN '27OOAKO8600T127' fails format/check-digit"
+    ],
+    "extracted": {
+      "invoice_no": "DEL/26-27/0114",
+      "invoice_date": "2026-12-22",
+      "seller_name": "Delta Instruments",
+      "seller_gstin": "27OOAKO8600T127",
+      "buyer_gstin": "33ZIMOZ8242M1ZS",
+      "line_items": [],
+      "taxable_value": 8500.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1530.0,
+      "grand_total": 10030.0
+    }
+  }
+]

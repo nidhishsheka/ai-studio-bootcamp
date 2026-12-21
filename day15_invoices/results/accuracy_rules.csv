@@ -1,0 +1,16 @@
+invoice,kind,method,confidence,decision,issues,planted_issue,invoice_no,invoice_date,seller_name,seller_gstin,buyer_gstin,taxable_value,cgst,sgst,igst,grand_total,line_items
+invoice_01.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_02.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_03.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_04.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_05.pdf,typed,text,1.0,approval_queue,grand total 11620.00 != taxable + tax (10620.00),wrong grand total,1,1,1,1,1,1,1,1,1,1,1
+invoice_06.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_07.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_08.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_09.pdf,scanned,ocr,0.85,approval_queue,line items sum 42200.00 != taxable value 43700.00,,1,1,1,1,1,1,1,1,1,1,0
+invoice_10.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_11.pdf,typed,text,1.0,approval_queue,CGST 12717.00 != 9% of taxable (8478.00),wrong tax,1,1,1,1,1,1,1,1,1,1,1
+invoice_12.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
+invoice_13.pdf,typed,text,1.0,approval_queue,seller GSTIN '32FNCNI8238X1Z0' fails format/check-digit,bad GSTIN check digit,1,1,1,1,1,1,1,1,1,1,1
+invoice_14.pdf,scanned,ocr,0.744,approval_queue,seller GSTIN '27OOAKO8600T127' fails format/check-digit,,1,1,1,0,1,1,1,1,1,1,0
+invoice_15.pdf,typed,text,1.0,auto_approved,,,1,1,1,1,1,1,1,1,1,1,1
