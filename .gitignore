@@ -229,3 +229,4 @@ qdrant_data/
 *.qdrant/
 .DS_Store
 day14_agent/data/created_tickets.json
+day13_api/data/feedback.jsonl
