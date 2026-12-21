@@ -47,6 +47,15 @@ Rules, in priority order:
 Keep answers under 120 words. Reply in the language of the question (English, Tamil or mixed)."""
 
 
+def build_user_message(masked_question: str, sources: list) -> str:
+    """The prompt sent with SYSTEM: numbered source excerpts, then the (PII-masked) question.
+    Shared by answer() and the Day 20 streaming endpoint so both send exactly the same prompt."""
+    blocks = "\n".join(
+        f'<source id="{i}" manual="{c.source}" page="{c.page}" section="{c.section}">\n{c.text}\n</source>'
+        for i, c in enumerate(sources, start=1))
+    return f"<sources>\n{blocks}\n</sources>\n\n<question>{masked_question}</question>"
+
+
 @dataclass
 class RagResult:
     answer: str
@@ -104,10 +113,7 @@ class RAG:
         if isinstance(prep, RagResult):
             return prep
         masked, sources, pii, ev = prep
-        blocks = "\n".join(
-            f'<source id="{i}" manual="{c.source}" page="{c.page}" section="{c.section}">\n{c.text}\n</source>'
-            for i, c in enumerate(sources, start=1))
-        user_msg = f"<sources>\n{blocks}\n</sources>\n\n<question>{masked}</question>"
+        user_msg = build_user_message(masked, sources)
         with self.tracer.span("llm_answer", as_type="generation", input=user_msg, model=self.model) as s:
             resp = self.client.messages.create(
                 model=self.model, max_tokens=400, temperature=0, system=SYSTEM,
