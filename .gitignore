@@ -233,3 +233,4 @@ day13_api/data/feedback.jsonl
 
 # day20 frontend source folder (the Python template above ignores every lib/)
 !day20_frontend/lib/
+day21_voice/data/replies/

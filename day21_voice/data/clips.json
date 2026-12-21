@@ -1,0 +1,7 @@
+[
+{"file": "en_ventilator_o2.wav", "lang": "en", "text": "The ventilator is showing O2 supply fail. What should we do first?"},
+{"file": "en_pump_blocked.wav", "lang": "en", "text": "The drip pump says blocked but the tubing is totally fine."},
+{"file": "en_monitor_flicker.wav", "lang": "en", "text": "The bedside monitor screen starts flickering after it has been on for a while."},
+{"file": "ta_ventilator_battery.wav", "lang": "ta", "text": "வென்டிலேட்டர் புது பேட்டரி எவ்வளவு நேரம் ஓடும்?"},
+{"file": "mix_pump_latch.wav", "lang": "ta-en", "text": "Pump door latch odanji pochu, use pannalama?"}
+]
