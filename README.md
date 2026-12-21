@@ -15,10 +15,12 @@ uv pip install -e .                # core deps
 uv pip install -e ".[models]"      # optional: real embedding + reranker models (Day 7+)
 uv pip install -e ".[tracing]"     # optional: Langfuse tracing (Day 11+)
 cp .env.example .env               # then add your ANTHROPIC_API_KEY
-pytest                             # 42 tests, no API key needed
+pytest                             # 115 tests, no API key needed (Days 16 DB tests skip without Postgres)
 ```
 
-Postgres for Day 3: `brew install postgresql@16 && brew services start postgresql@16 && createdb bootcamp`, then set `DATABASE_URL` in `.env`.
+Postgres for Days 3 and 16: `brew install postgresql@16 && brew services start postgresql@16 && createdb bootcamp`, then set `DATABASE_URL` in `.env`, run `python day03_sql/load.py` and `psql bootcamp -f day16_text2sql/setup_readonly.sql`.
+
+OCR for Day 15 scans: `brew install tesseract`. Node 20+ for Day 20.
 
 ## Progress
 
@@ -35,6 +37,16 @@ Postgres for Day 3: `brew install postgresql@16 && brew services start postgresq
 | 9 | Hybrid retrieval | `python day09_retrieval/benchmark.py` | `hybrid.py`, `benchmark.md` |
 | 10 | Grounded answers + guardrails | `python day10_rag/rag.py "…"` · `python day10_rag/run_guardrails.py --llm` | RAG v1, `guardrails.md` |
 | 11 | Evals + observability | `python day11_evals/run_eval.py --offline` · `python day11_evals/run_eval.py` | golden set (30), `eval_report.md`, traces |
+| 12 | Week 2 review | — | `blog_week2.md`, `quiz2_notes.md` |
+| 13 | FastAPI service | `uvicorn service.main:app --app-dir day13_api --reload` | `/health`, `/ask` (X-API-Key), `/docs` |
+| 14 | LangGraph agent | `python day14_agent/run_agent.py "…"` · `python day14_agent/run_conversations.py` | 3 tools + approved ticket creation, step cap |
+| 15 | Invoice Document AI | `python day15_invoices/run.py` (`--method vision`) | GST validation, approval queue, `report.md` |
+| 16 | Text-to-SQL safety | `python day16_text2sql/safety_test.py` · `python day16_text2sql/run_questions.py` | read-only role + sqlglot validator, `safety_log.md` |
+| 17 | Risk scoring | `python day17_risk/risk.py` | rules + Isolation Forest, top 10 with reasons |
+| 18 | Week 3 review | — | `quiz3_notes.md`, `squad_charter.md` |
+| 19 | MCP server | `python day19_mcp/mcp_agent.py --list` | `search_manuals`, `create_service_ticket` (user confirms), resources |
+| 20 | Streaming frontend | `cd day20_frontend && npm install && npm run dev` | Next.js chat: streaming, citations, feedback |
+| 21 | Voice pipeline | `bash day21_voice/make_clips.sh && python day21_voice/voice_loop.py` | STT → RAG → TTS, latency + WER per clip |
 
 ## Notes
 
