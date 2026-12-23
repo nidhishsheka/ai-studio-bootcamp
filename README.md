@@ -13,8 +13,9 @@ uv venv --python 3.12
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 uv pip install -e .                # core deps
 uv pip install -e ".[models]"      # optional: real embedding + reranker models (Day 7+)
+uv pip install -e ".[tracing]"     # optional: Langfuse tracing (Day 11+)
 cp .env.example .env               # then add your ANTHROPIC_API_KEY
-pytest                             # 37 tests, no API key needed
+pytest                             # 42 tests, no API key needed
 ```
 
 Postgres for Day 3: `brew install postgresql@16 && brew services start postgresql@16 && createdb bootcamp`, then set `DATABASE_URL` in `.env`.
@@ -33,6 +34,7 @@ Postgres for Day 3: `brew install postgresql@16 && brew services start postgresq
 | 8 | Ingestion pipeline | `python day08_ingestion/compare.py` | `ingest/`, `comparison.md` |
 | 9 | Hybrid retrieval | `python day09_retrieval/benchmark.py` | `hybrid.py`, `benchmark.md` |
 | 10 | Grounded answers + guardrails | `python day10_rag/rag.py "…"` · `python day10_rag/run_guardrails.py --llm` | RAG v1, `guardrails.md` |
+| 11 | Evals + observability | `python day11_evals/run_eval.py --offline` · `python day11_evals/run_eval.py` | golden set (30), `eval_report.md`, traces |
 
 ## Notes
 

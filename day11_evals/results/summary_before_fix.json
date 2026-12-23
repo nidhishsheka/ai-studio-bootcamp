@@ -1,0 +1,12 @@
+{
+  "tag": "before_fix",
+  "embedder": "lsa-tfidf-fallback",
+  "k": 4,
+  "n": 30,
+  "context_precision": 0.92,
+  "context_recall": 0.96,
+  "faithfulness": null,
+  "answer_relevance": null,
+  "answerable_answered": "24/25",
+  "unanswerable_refused": "1/5"
+}
