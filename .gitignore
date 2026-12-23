@@ -228,3 +228,4 @@ __marimo__/
 qdrant_data/
 *.qdrant/
 .DS_Store
+day14_agent/data/created_tickets.json

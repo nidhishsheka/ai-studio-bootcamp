@@ -1,0 +1,12 @@
+[
+{"id": 1, "question": "Ventilator shows O2 supply fail, what should we do first?", "expect_tools": ["rag_search"], "must_contain": ["cylinder"]},
+{"id": 2, "question": "What's the status of ticket TKT-0002?", "expect_tools": ["ticket_lookup"], "must_contain": ["in_progress"]},
+{"id": 3, "question": "List the open tickets at Green Valley Clinic.", "expect_tools": ["ticket_lookup"], "must_contain": ["TKT-0003"]},
+{"id": 4, "question": "The pump delivered 103.5 mL in an hour at 100 mL/h. What's the error in percent, and is it within spec?", "expect_tools": ["calculator", "rag_search"], "must_contain": ["3.5"]},
+{"id": 5, "question": "How often does the ventilator O2 sensor need calibrating, and how many calibrations is that per year?", "expect_tools": ["rag_search", "calculator"], "must_contain": ["30 days"]},
+{"id": 6, "question": "Lakeside General's infusion pump door latch broke. Check the manual: can they keep using it? Then raise a high-priority ticket.", "expect_tools": ["rag_search", "create_service_ticket"], "approve": true, "must_contain": ["TKT-0016"]},
+{"id": 7, "question": "Raise a low-priority ticket for City Care Hospital: ECG machine paper tray loose.", "expect_tools": ["create_service_ticket"], "approve": false, "must_contain": ["reject"]},
+{"id": 8, "question": "Is there already an open ticket for a ventilator at Sunrise Multispeciality before I raise a new one?", "expect_tools": ["ticket_lookup"], "must_contain": ["TKT-0006"]},
+{"id": 9, "question": "What's the warranty period of the AeroVent V300?", "expect_tools": ["rag_search"], "must_contain": ["know"]},
+{"id": 10, "question": "pump door latch maatha enna tool venum, evlo neram aagum?", "expect_tools": ["rag_search"], "must_contain": ["T10"]}
+]
