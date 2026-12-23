@@ -21,6 +21,9 @@ dependencies = [
     "reportlab>=4.2",
     "scikit-learn>=1.5",
     "numpy>=1.26",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27",
 ]
 
 [project.optional-dependencies]
@@ -34,5 +37,5 @@ tracing = ["langfuse>=5"]
 packages = []
 
 [tool.pytest.ini_options]
-pythonpath = [".", "day02_tickets", "day04_chat", "day05_triager", "day07_vector_search", "day08_ingestion", "day09_retrieval", "day10_rag", "day11_evals"]
-testpaths = ["day02_tickets/tests", "day04_chat/tests", "day05_triager/tests", "day07_vector_search/tests", "day08_ingestion/tests", "day09_retrieval/tests", "day10_rag/tests", "day11_evals/tests"]
+pythonpath = [".", "day02_tickets", "day04_chat", "day05_triager", "day07_vector_search", "day08_ingestion", "day09_retrieval", "day10_rag", "day11_evals", "day13_api"]
+testpaths = ["day02_tickets/tests", "day04_chat/tests", "day05_triager/tests", "day07_vector_search/tests", "day08_ingestion/tests", "day09_retrieval/tests", "day10_rag/tests", "day11_evals/tests", "day13_api/tests"]
