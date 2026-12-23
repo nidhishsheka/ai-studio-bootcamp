@@ -21,6 +21,7 @@ from fastapi import Depends, FastAPI, Request  # noqa: E402
 
 from service.deps import get_rag, require_api_key  # noqa: E402
 from service.schemas import AskRequest, AskResponse, HealthResponse, Source  # noqa: E402
+from service.streaming import router as streaming_router  # noqa: E402
 
 load_dotenv()
 log = logging.getLogger("service")
@@ -42,6 +43,9 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="AMC Manual Assistant", version="1.0.0", lifespan=lifespan,
               description="Answers biomedical equipment questions from service manuals, with citations.")
+
+
+app.include_router(streaming_router)  # Day 20: /ask/stream and /feedback
 
 
 @app.middleware("http")

@@ -229,3 +229,7 @@ qdrant_data/
 *.qdrant/
 .DS_Store
 day14_agent/data/created_tickets.json
+day13_api/data/feedback.jsonl
+
+# day20 frontend source folder (the Python template above ignores every lib/)
+!day20_frontend/lib/
