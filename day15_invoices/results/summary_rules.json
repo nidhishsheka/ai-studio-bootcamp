@@ -1,0 +1,21 @@
+{
+  "method": "rules",
+  "field_accuracy": 0.982,
+  "per_field": {
+    "invoice_no": "15/15",
+    "invoice_date": "15/15",
+    "seller_name": "15/15",
+    "seller_gstin": "14/15",
+    "buyer_gstin": "15/15",
+    "taxable_value": "15/15",
+    "cgst": "15/15",
+    "sgst": "15/15",
+    "igst": "15/15",
+    "grand_total": "15/15",
+    "line_items": "13/15"
+  },
+  "auto_approved": 10,
+  "sent_to_queue": 5,
+  "planted_errors_caught": "3/3",
+  "wrongly_auto_approved": []
+}

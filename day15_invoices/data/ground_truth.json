@@ -1,0 +1,464 @@
+{
+  "invoice_01.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "BIO/26-27/0101",
+      "invoice_date": "2026-10-08",
+      "seller_name": "BioCal Labs LLP",
+      "seller_gstin": "33ABZVE7017H1Z6",
+      "buyer_gstin": "33DKOWL5597M1ZU",
+      "line_items": [
+        {
+          "description": "O2 sensor (AV-O2S-300)",
+          "qty": 1,
+          "rate": 8500.0,
+          "amount": 8500.0
+        }
+      ],
+      "taxable_value": 8500.0,
+      "cgst": 765.0,
+      "sgst": 765.0,
+      "igst": 0.0,
+      "grand_total": 10030.0
+    },
+    "planted_issue": null
+  },
+  "invoice_02.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "KAV/26-27/0102",
+      "invoice_date": "2026-11-08",
+      "seller_name": "Kaveri Traders",
+      "seller_gstin": "29JXQNH8463N1ZA",
+      "buyer_gstin": "33PCOSZ6897O1ZK",
+      "line_items": [
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 2,
+          "rate": 4600.0,
+          "amount": 9200.0
+        },
+        {
+          "description": "PM kit AV-PMK-300",
+          "qty": 3,
+          "rate": 14200.0,
+          "amount": 42600.0
+        }
+      ],
+      "taxable_value": 51800.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 9324.0,
+      "grand_total": 61124.0
+    },
+    "planted_issue": null
+  },
+  "invoice_03.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "LOT/26-27/0103",
+      "invoice_date": "2026-11-27",
+      "seller_name": "Lotus Biomed Pvt Ltd",
+      "seller_gstin": "32AGERF1284J1ZK",
+      "buyer_gstin": "33QPEDD7477B1ZG",
+      "line_items": [
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 4,
+          "rate": 4600.0,
+          "amount": 18400.0
+        },
+        {
+          "description": "Field visit charge",
+          "qty": 4,
+          "rate": 1500.0,
+          "amount": 6000.0
+        },
+        {
+          "description": "Calibration service (per device)",
+          "qty": 1,
+          "rate": 2500.0,
+          "amount": 2500.0
+        }
+      ],
+      "taxable_value": 26900.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 4842.0,
+      "grand_total": 31742.0
+    },
+    "planted_issue": null
+  },
+  "invoice_04.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "DEL/26-27/0104",
+      "invoice_date": "2026-11-17",
+      "seller_name": "Delta Instruments",
+      "seller_gstin": "27HFRQL2283H1ZT",
+      "buyer_gstin": "33JJFUK7338P1Z7",
+      "line_items": [
+        {
+          "description": "Field visit charge",
+          "qty": 3,
+          "rate": 1500.0,
+          "amount": 4500.0
+        }
+      ],
+      "taxable_value": 4500.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 810.0,
+      "grand_total": 5310.0
+    },
+    "planted_issue": null
+  },
+  "invoice_05.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "APE/26-27/0105",
+      "invoice_date": "2026-11-05",
+      "seller_name": "Apex Medical Spares Pvt Ltd",
+      "seller_gstin": "33DVPMM1252I1ZM",
+      "buyer_gstin": "33XCJCB8383B1Z0",
+      "line_items": [
+        {
+          "description": "Field visit charge",
+          "qty": 1,
+          "rate": 1500.0,
+          "amount": 1500.0
+        },
+        {
+          "description": "Calibration service (per device)",
+          "qty": 3,
+          "rate": 2500.0,
+          "amount": 7500.0
+        }
+      ],
+      "taxable_value": 9000.0,
+      "cgst": 810.0,
+      "sgst": 810.0,
+      "igst": 0.0,
+      "grand_total": 11620.0
+    },
+    "planted_issue": "wrong grand total"
+  },
+  "invoice_06.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "BIO/26-27/0106",
+      "invoice_date": "2026-11-02",
+      "seller_name": "BioCal Labs LLP",
+      "seller_gstin": "33QBPCS8574H1Z9",
+      "buyer_gstin": "33YYSOW5188V1Z5",
+      "line_items": [
+        {
+          "description": "Door latch FS-DL-20",
+          "qty": 4,
+          "rate": 1850.0,
+          "amount": 7400.0
+        },
+        {
+          "description": "Calibration service (per device)",
+          "qty": 4,
+          "rate": 2500.0,
+          "amount": 10000.0
+        }
+      ],
+      "taxable_value": 17400.0,
+      "cgst": 1566.0,
+      "sgst": 1566.0,
+      "igst": 0.0,
+      "grand_total": 20532.0
+    },
+    "planted_issue": null
+  },
+  "invoice_07.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "KAV/26-27/0107",
+      "invoice_date": "2026-11-25",
+      "seller_name": "Kaveri Traders",
+      "seller_gstin": "29UMNLB5953T1ZP",
+      "buyer_gstin": "33OJRAZ8061M1ZO",
+      "line_items": [
+        {
+          "description": "O2 sensor (AV-O2S-300)",
+          "qty": 1,
+          "rate": 8500.0,
+          "amount": 8500.0
+        }
+      ],
+      "taxable_value": 8500.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1530.0,
+      "grand_total": 10030.0
+    },
+    "planted_issue": null
+  },
+  "invoice_08.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "LOT/26-27/0108",
+      "invoice_date": "2026-12-01",
+      "seller_name": "Lotus Biomed Pvt Ltd",
+      "seller_gstin": "32EIHPQ6423K1Z0",
+      "buyer_gstin": "33HVSKP6221A1ZU",
+      "line_items": [
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 4,
+          "rate": 4600.0,
+          "amount": 18400.0
+        }
+      ],
+      "taxable_value": 18400.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 3312.0,
+      "grand_total": 21712.0
+    },
+    "planted_issue": null
+  },
+  "invoice_09.pdf": {
+    "kind": "scanned",
+    "printed": {
+      "invoice_no": "DEL/26-27/0109",
+      "invoice_date": "2026-12-28",
+      "seller_name": "Delta Instruments",
+      "seller_gstin": "27QXDXS7539K1ZW",
+      "buyer_gstin": "33EKDKK8510X1ZO",
+      "line_items": [
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 3,
+          "rate": 4600.0,
+          "amount": 13800.0
+        },
+        {
+          "description": "Field visit charge",
+          "qty": 1,
+          "rate": 1500.0,
+          "amount": 1500.0
+        },
+        {
+          "description": "PM kit AV-PMK-300",
+          "qty": 2,
+          "rate": 14200.0,
+          "amount": 28400.0
+        }
+      ],
+      "taxable_value": 43700.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 7866.0,
+      "grand_total": 51566.0
+    },
+    "planted_issue": null
+  },
+  "invoice_10.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "APE/26-27/0110",
+      "invoice_date": "2026-10-23",
+      "seller_name": "Apex Medical Spares Pvt Ltd",
+      "seller_gstin": "33UOFUG9918R1ZG",
+      "buyer_gstin": "33TYKLM4826R1ZF",
+      "line_items": [
+        {
+          "description": "Field visit charge",
+          "qty": 4,
+          "rate": 1500.0,
+          "amount": 6000.0
+        },
+        {
+          "description": "SpO2 board VV-SPO2-8",
+          "qty": 1,
+          "rate": 11800.0,
+          "amount": 11800.0
+        },
+        {
+          "description": "O2 sensor (AV-O2S-300)",
+          "qty": 1,
+          "rate": 8500.0,
+          "amount": 8500.0
+        }
+      ],
+      "taxable_value": 26300.0,
+      "cgst": 2367.0,
+      "sgst": 2367.0,
+      "igst": 0.0,
+      "grand_total": 31034.0
+    },
+    "planted_issue": null
+  },
+  "invoice_11.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "BIO/26-27/0111",
+      "invoice_date": "2026-11-28",
+      "seller_name": "BioCal Labs LLP",
+      "seller_gstin": "33TSVNA5463K1ZZ",
+      "buyer_gstin": "33EYILF1989O1ZZ",
+      "line_items": [
+        {
+          "description": "PM kit AV-PMK-300",
+          "qty": 4,
+          "rate": 14200.0,
+          "amount": 56800.0
+        },
+        {
+          "description": "SpO2 board VV-SPO2-8",
+          "qty": 2,
+          "rate": 11800.0,
+          "amount": 23600.0
+        },
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 3,
+          "rate": 4600.0,
+          "amount": 13800.0
+        }
+      ],
+      "taxable_value": 94200.0,
+      "cgst": 12717.0,
+      "sgst": 8478.0,
+      "igst": 0.0,
+      "grand_total": 115395.0
+    },
+    "planted_issue": "wrong tax"
+  },
+  "invoice_12.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "KAV/26-27/0112",
+      "invoice_date": "2026-12-15",
+      "seller_name": "Kaveri Traders",
+      "seller_gstin": "29RFHKF1912L1Z8",
+      "buyer_gstin": "33NHNXF7099Y1Z7",
+      "line_items": [
+        {
+          "description": "NiMH battery FS-BAT-6",
+          "qty": 3,
+          "rate": 3900.0,
+          "amount": 11700.0
+        },
+        {
+          "description": "O2 sensor (AV-O2S-300)",
+          "qty": 2,
+          "rate": 8500.0,
+          "amount": 17000.0
+        },
+        {
+          "description": "Calibration service (per device)",
+          "qty": 1,
+          "rate": 2500.0,
+          "amount": 2500.0
+        }
+      ],
+      "taxable_value": 31200.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 5616.0,
+      "grand_total": 36816.0
+    },
+    "planted_issue": null
+  },
+  "invoice_13.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "LOT/26-27/0113",
+      "invoice_date": "2026-11-20",
+      "seller_name": "Lotus Biomed Pvt Ltd",
+      "seller_gstin": "32FNCNI8238X1Z0",
+      "buyer_gstin": "33HVAOK7630U1ZX",
+      "line_items": [
+        {
+          "description": "Door latch FS-DL-20",
+          "qty": 4,
+          "rate": 1850.0,
+          "amount": 7400.0
+        },
+        {
+          "description": "SpO2 board VV-SPO2-8",
+          "qty": 4,
+          "rate": 11800.0,
+          "amount": 47200.0
+        },
+        {
+          "description": "PM kit AV-PMK-300",
+          "qty": 4,
+          "rate": 14200.0,
+          "amount": 56800.0
+        }
+      ],
+      "taxable_value": 111400.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 20052.0,
+      "grand_total": 131452.0
+    },
+    "planted_issue": "bad GSTIN check digit"
+  },
+  "invoice_14.pdf": {
+    "kind": "scanned",
+    "printed": {
+      "invoice_no": "DEL/26-27/0114",
+      "invoice_date": "2026-12-22",
+      "seller_name": "Delta Instruments",
+      "seller_gstin": "27OOAKO8600T1Z7",
+      "buyer_gstin": "33ZIMOZ8242M1ZS",
+      "line_items": [
+        {
+          "description": "O2 sensor (AV-O2S-300)",
+          "qty": 1,
+          "rate": 8500.0,
+          "amount": 8500.0
+        }
+      ],
+      "taxable_value": 8500.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1530.0,
+      "grand_total": 10030.0
+    },
+    "planted_issue": null
+  },
+  "invoice_15.pdf": {
+    "kind": "typed",
+    "printed": {
+      "invoice_no": "APE/26-27/0115",
+      "invoice_date": "2026-11-23",
+      "seller_name": "Apex Medical Spares Pvt Ltd",
+      "seller_gstin": "33SOQCG4605F1ZF",
+      "buyer_gstin": "33YRQMV2783W1ZT",
+      "line_items": [
+        {
+          "description": "PM kit AV-PMK-300",
+          "qty": 3,
+          "rate": 14200.0,
+          "amount": 42600.0
+        },
+        {
+          "description": "Field visit charge",
+          "qty": 4,
+          "rate": 1500.0,
+          "amount": 6000.0
+        },
+        {
+          "description": "Backlight inverter VV-INV-8",
+          "qty": 4,
+          "rate": 4600.0,
+          "amount": 18400.0
+        }
+      ],
+      "taxable_value": 67000.0,
+      "cgst": 6030.0,
+      "sgst": 6030.0,
+      "igst": 0.0,
+      "grand_total": 79060.0
+    },
+    "planted_issue": null
+  }
+}
